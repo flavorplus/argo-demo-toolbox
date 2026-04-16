@@ -2,7 +2,7 @@ FROM docker:27-cli
 
 ARG TARGETARCH
 
-RUN apk add --no-cache curl bash jq sed
+RUN apk add --no-cache curl bash jq sed openssl
 
 # Install kubectl (arch-aware)
 RUN curl -LO "https://dl.k8s.io/release/$(curl -Ls https://dl.k8s.io/release/stable.txt)/bin/linux/${TARGETARCH}/kubectl" \
