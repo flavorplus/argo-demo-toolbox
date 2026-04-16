@@ -8,8 +8,7 @@ An isolated, single-command demo environment that runs ArgoCD on a local KinD cl
 docker run -it --rm \
   -v /var/run/docker.sock:/var/run/docker.sock \
   -v argo-demo-kubeconfig:/root/.kube \
-  -p 30443:30443 \
-  ghcr.io/<your-org>/argo-demo-toolbox:latest
+  ghcr.io/flavorplus/argo-demo-toolbox/argo-demo-toolbox:latest
 ```
 
 > Replace `<your-org>` with your GitHub org/user after the pipeline has built the image.
